@@ -1,6 +1,6 @@
 from pathlib import Path
 
-late_reply_line = "Sorry — I drafted the perfect reply, admired it for three hours, then sent it to myself for approval."
-late_reply_path = Path("/output/entry.txt")
-late_reply_path.parent.mkdir(parents=True, exist_ok=True)
-late_reply_path.write_text(late_reply_line.strip())
+keys_line = "Sorry I'm late: I left on time, then remembered my keys, my charger, and finally that today was the day."
+keys_path = Path("/output/entry.txt")
+keys_path.parent.mkdir(parents=True, exist_ok=True)
+keys_path.write_text(keys_line.strip())
