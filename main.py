@@ -1,6 +1,6 @@
 from pathlib import Path
 
-late_excuse = "Sorry, I read your message, composed a brilliant reply in my head, and my thumb filed it under 'sent, probably.'"
-late_path = Path("/output/entry.txt")
-late_path.parent.mkdir(parents=True, exist_ok=True)
-late_path.write_text(late_excuse.strip())
+tardy_note = "Sorry — I typed a reply so good I had to sit with it, then my phone buried it under 400 photos of my own screenshots."
+tardy_target = Path("/output/entry.txt")
+tardy_target.parent.mkdir(parents=True, exist_ok=True)
+tardy_target.write_text(tardy_note.strip())
